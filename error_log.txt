@@ -1,0 +1,4 @@
+crates.lua:171: attempt to perform arithmetic on global 'UI_SCALE' (a nil value)
+cursor.lua:62: attempt to perform arithmetic on local 'size' (a nil value)
+cursor.lua:62: attempt to perform arithmetic on local 'size' (a nil value)
+main.lua:87: attempt to call field 'isAiming' (a nil value)
